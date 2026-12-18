@@ -13,3 +13,8 @@ This repository contains custom skills — context files that extend AI agent ca
 - **Use clear, imperative language.** The agent reads these instructions directly, so be explicit about expected behavior.
 - **Document dependencies.** Note any required MCP servers, tools, or external services the skill depends on.
 
+## README.md
+
+Keep `README.md` short and in the same shape when you add, rename, or remove a skill.
+
+
