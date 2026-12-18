@@ -43,10 +43,10 @@ Priority order:
 
 ### 3. Translate
 
+- If input text is chinese, providing two translating versions, if not, only one version.
 - Accurate, natural, faithful to original meaning.
 - Technical terms: keep English with Chinese gloss if needed.
 - If user requests bilingual output, show both source and translation.
-- Provide two translating versions
 
 ### 4. Append to Obsidian via MCPVault
 
@@ -64,10 +64,10 @@ Append using this structure:
 
 ```markdown
 ### [Source]→[Target] | YYYY-MM-DD
-**origin**
+- **Text**
 [original text]
 
-**translation**
+- **Translation**
 1.[translated text]
 2.[translated text]
 ```
