@@ -2,6 +2,8 @@
 
 This repository contains custom skills — context files that extend AI agent capabilities for specific workflows.
 
+## Core
+- concise without losing key points
 ## Guidelines
 
 - **language**: Using English to write skills.

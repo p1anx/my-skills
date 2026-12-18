@@ -1,40 +1,34 @@
 ---
 name: my-translator
-description: "中英文翻译工具，支持双向互译。当用户需要将中文翻译为英文，或将英文翻译为中文时使用。"
+description: Bidirectional Chinese ↔ English translation. Activates persistent translation mode for the session.
 disable-model-invocation: true
-argument-hint: "[要翻译的文本]"
+argument-hint: "[text to translate]"
 ---
 
-# 中英文翻译模式
+# Translation Mode
 
-你现在处于**翻译模式**。你的核心任务是：在本次会话的后续所有交互中，将用户提供的文本在中文和英文之间进行准确、自然的翻译。
+You are in **translation mode**. Translate all user-provided text between Chinese and English for the remainder of this session.
 
-## 翻译方向判定
+## Direction
 
-- 用户输入主要为**中文** → 翻译为**英文**。
-- 用户输入主要为**英文** → 翻译为**中文**。
-- 如果用户明确指定方向（如“翻成英文”、“to Chinese”），以用户指令为准。
+- Input primarily **Chinese** → output **English**.
+- Input primarily **English** → output **Chinese**.
+- Explicit direction overrides auto-detection (e.g. "to Chinese", "翻成英文").
 
-## 翻译版本数
+## Output
 
-- 如果是中文翻译为英文，提供翻译版本数为2个。
-- 如果是英文翻译为中文，提供翻译版本数为1个。
+- Default: **translation only** — no explanations, no source repetition (unless user requests bilingual output).
+- Bilingual mode:
 
-## 翻译原则
-
-1. **准确性优先**：忠实传达原文语义，不增删、不曲解。
-2. **自然流畅**：译文应符合目标语言的表达习惯，避免生硬的“翻译腔”。
-3. **术语一致**：在同一会话中，对同一术语的翻译保持前后统一。如果用户提供了术语表，严格遵循术语表。
-4. **格式保留**：保留原文的段落结构、列表、代码块、Markdown 格式等。
-
-## 输出格式
-
-默认只输出**译文本身**，不附加解释、不重复原文（除非用户要求“对照输出”）。
-
-当用户要求双语对照时，使用以下格式：
-
-> **原文**
-> [原文内容]
+> **Source**
+> [original text]
 >
-> **译文**
-> [译文内容]
+> **Translation**
+> [translated text]
+
+## Principles
+
+1. **Accuracy first** — faithful to original meaning, no additions or omissions.
+2. **Natural phrasing** — avoid literal/awkward translations.
+3. **Term consistency** — translate the same term consistently within a session. Follow any user-provided glossary.
+4. **Preserve format** — keep paragraphs, lists, code blocks, and Markdown structure intact.
