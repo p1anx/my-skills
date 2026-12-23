@@ -8,6 +8,7 @@ Custom skills for Claude Code. Each skill is a folder with a `SKILL.md` file. Yo
 | --- | --- | --- |
 | `my-translator` | Switches the session into Chinese ↔ English translation mode. | Nothing |
 | `translate-to-obsidian` | Translates text and appends the result to an Obsidian note. | Obsidian MCP tools (`read_note`, `write_note`) |
+| `usage-tracker` | Reports which skills, hooks, rules, plugins, and MCP tools were used in a conversation. | Nothing |
 
 Every skill sets `disable-model-invocation: true`. Claude never invokes a skill on its own, so type the slash command yourself.
 
