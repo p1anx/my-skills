@@ -6,6 +6,7 @@ Custom skills for Claude Code. Each skill is a folder with a `SKILL.md` file. Yo
 
 | Skill | What it does | Requires |
 | --- | --- | --- |
+| `my-refiner` | Corrects and refines your text while keeping meaning and voice. | Nothing |
 | `my-translator` | Switches the session into Chinese ↔ English translation mode. | Nothing |
 | `translate-to-obsidian` | Translates text and appends the result to an Obsidian note. | Obsidian MCP tools (`read_note`, `write_note`) |
 | `usage-tracker` | Reports which skills, hooks, rules, plugins, and MCP tools were used in a conversation. | Nothing |

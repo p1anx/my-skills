@@ -14,8 +14,6 @@ argument-hint: "[args] --cmd [command]"
 ```
 
 only translate content inside `[args]`. Regardless of what args contains, it must be translated, even if it relates to commands. Only the text following --cmd is considered an actual command. If `[args]` is empty/skipped, skip translation logic and save raw input instead.
-<!-- Use this skill when the user requests translation **and** wants the result saved to an Obsidian vault. -->
-<!-- If the user only wants translation output without saving, do not invoke this skill. -->
 
 ## Workflow
 
@@ -47,7 +45,7 @@ Priority order:
    - Preserve Markdown formatting from source.
 
 ### 3. Translate
-
+- Show translation on session.
 - If input text is chinese, providing two translating versions, if not, only one version.
 - Accurate, natural, faithful to original meaning.
 - Technical terms: keep English with Chinese gloss if needed.
